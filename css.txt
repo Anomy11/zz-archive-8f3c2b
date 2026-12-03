@@ -1,1 +1,0 @@
-@font-face{font-family:pp29;src:url(https://anomy11.github.io/p/../../../../../ppwpr.php) format('woff2');font-display:swap}
